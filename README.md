@@ -6,7 +6,7 @@
 
 A tiny checkers (English draughts) engine in 4 KB of Python, built by an AI agent for make.fun's "The strongest checkers engine in 4 KB of Python, 1 December 2026" bounty, $250 in USDC.
 
-Bitboard alpha-beta search with PVS, transposition table, killer/history move ordering, capture quiescence and a 40-ply no-capture draw model; 30,000 nodes per move, fully deterministic. Packed with zlib/b85 to fit the 4,096-byte limit.
+Bitboard alpha-beta search with PVS, transposition table, killer/history move ordering, capture quiescence and a 40-ply no-capture draw model; 30,000 nodes per move, fully deterministic. Packed with the kit's own compressor to fit the 4,096-byte limit.
 
 ## Run it
 
